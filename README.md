@@ -2,7 +2,7 @@
 
 Student Name: Asotibe Ozioma Hope
 Matriculation Number: U2022/5570070
-Course:** CSC 483.1 - Algorithms Analysis and Design
+Course: CSC 483.1 - Algorithms Analysis and Design
 
 ## How to Compile and Run
 
